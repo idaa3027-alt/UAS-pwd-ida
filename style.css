@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #d6eef5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #b8e1ef;
+    border-bottom: 3px solid #8fbccc;
+    padding: 15px 0;
+    gap: 15px;
+}
+
+header img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.header-center {
+    text-align: center;
+}
+
+header h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* LAYOUT */
+.main-area {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    width: 250px;
+    background: white;
+    border-right: 2px solid #ccc;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.sidebar h3 {
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.btn.merah {
+    width: 80%;
+    padding: 11px;
+    margin: 8px auto;
+    font-size: 13px;
+    background: #c62828;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn.merah:hover {
+    background: #aa1e1e;
+}
+
+.content {
+    flex: 1;
+    padding: 30px 40px;
+    text-align: center;
+}
+
+.content h2 {
+    margin-bottom: 22px;
+}
+
+/* FORM REVISED */
+#form-mahasiswa form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.row label {
+    width: 120px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.row span {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+.submit {
+    width: 250px;
+    padding: 9px;
+    background: #4caf50;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+/* TABEL JADWAL */
+table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    font-size: 14px;
+}
+
+.jadwal th, .jadwal td {
+    border: 1px solid black;
+    padding: 8px 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.pink { background: #f9c6d2; }
+.hijau { background: #c4f3c1; }
+.biru { background: #c8d8ff; }
+.kuning { background: #f5ecab; }
+.abu { background: #e8e8e8; }
+
+/* FOOTER */
+footer {
+    background: #b8e1ef;
+    border-top: 2px solid #8fbccc;
+    text-align: center;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+}
